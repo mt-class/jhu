@@ -31,8 +31,8 @@ Project Presentations
 ---------------------
 
 This year, the final projects will be presented as a poster during the last week of classes.
-There will be a poster session on Thursday, December 10, in Hackerman Hall, 3rd floor, in front
-of office 325.
+There will be a poster session on Thursday, December 10, at the usual class time,
+in Hackerman Hall, 3rd floor, in front of office 325.
 
 Project Proposal
 ----------------
